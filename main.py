@@ -27,7 +27,7 @@ app.config["PERMANENT_SESSION_LIFETIME"] = timedelta(days=365)
 
 
 # ---------------------------------------------------------------------
-# 1. GRAMMAR CONTENT
+# 1. GRAMMAR CONTENT [ PENJELASAN ]
 # ---------------------------------------------------------------------
 
 GRAMMAR_TOPICS: list[dict[str, Any]] = [
