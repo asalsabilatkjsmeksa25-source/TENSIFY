@@ -42,8 +42,8 @@ Contoh prompt yang digunakan selama pengerjaan:
 ## 5. Evaluasi Hasil Bantuan AI
 
 Jawaban AI tidak langsung diterapkan tanpa pemeriksaan. Kode dan saran yang diberikan diuji melalui aplikasi untuk mengetahui apakah hasilnya sesuai dengan kebutuhan.
+Apabila ditemukan error atau hasil yang tidak sesuai, dilakukan pemeriksaan dan perbaikan kembali. Tetapi saya juga membuat kode masih dibantu AI, jadi dari situ saya paham bagaimana sistem kode itu sendiri berjalan.
 
-Apabila ditemukan error atau hasil yang tidak sesuai, dilakukan pemeriksaan dan perbaikan kembali.
 
 ## 6. Hal yang Dipelajari
 
